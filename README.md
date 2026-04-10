@@ -6,6 +6,8 @@ This innovative OpenEnv environment replicates the precision of industrial CNC m
 
 The platform creates a sophisticated reinforcement learning challenge, compelling agents to break down intricate letterforms into optimal stroke patterns, optimizing both fidelity and efficiency in their artistic execution.
 
+**Space URL** - https://huggingface.co/spaces/tvjiya/Learn-Handwriting-ENV
+
 ## Architecture
 
 The project follows the OpenEnv 5-step implementation pattern:
